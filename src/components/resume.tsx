@@ -4,7 +4,7 @@ import { textVariant } from "../utils/motion";
 import { styles } from "../styles";
 
 const Resume = () => {
-  const resumeLink = "https://drive.google.com/file/d/1gh97Rh3ShK8AQ90kh5Mh0JG6B5wKI_-q/view"; // <-- put your resume link
+  const resumeLink = "https://drive.google.com/file/d/1YbpUeyDA12hFnv0LrdiLHFnEqfKgltnp/view?usp=sharing"; // <-- put your resume link
 
   return (
     <SectionWrapper idName="resume">

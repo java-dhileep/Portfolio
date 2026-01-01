@@ -55,18 +55,18 @@ export const NAV_LINKS = [
    {
   id: "resume",
   title: "Resume",
-  link: "https://drive.google.com/file/d/1gh97Rh3ShK8AQ90kh5Mh0JG6B5wKI_-q/view", 
+  link: "https://drive.google.com/file/d/1YbpUeyDA12hFnv0LrdiLHFnEqfKgltnp/view?usp=sharing", 
 },
   {
     id: "contact",
     title: "Contact",
     link: null,
   },
-  {
-    id: "source-code",
-    title: "Source Code",
-    link: "https://github.com/Sanjaykumar322004",
-  },
+  // {
+  //   id: "source-code",
+  //   title: "Source Code",
+  //   link: "https://github.com/java-dhileep",
+  // },
 
  
 
@@ -149,7 +149,7 @@ export const TECHNOLOGIES = [
 ] as const;
 
 // Experiences
-export const EXPERIENCES = [
+export const EXPERIENCES1 = [
   {
     title: "Full Stack  Developer Intern",
     company_name: "Tap Academy",
@@ -167,24 +167,50 @@ export const EXPERIENCES = [
   },
   
 ] as const;
+export const EXPERIENCES2 = [
+  {
+    title: "SAP ABAP Intern", 
+    company_name: "Vriksham Soft Tech",
+    icon: tap,
+    iconBg: "#383E56",
+    date: "March 2024 - June 2024",
+    points: [
+      "Learned the basics of SAP ABAP programming, including reports, forms, and data dictionary.",
+      "Assisted in simple code development and debugging tasks.",
+      "Gained exposure to real-time SAP project environments and collaboration with functional teams.",
+    ],
+  },
+  
+] as const;
 
 
 // Education
-export const EDUCATION = [
+export const EDUCATION1 = [
   {
-    degree: "B.Tech in Artificial Intelligence and Data Science",
+    degree: "Master of Computer Applications (MCA)",
     college: "Paavai College of Engineering",
-    year: "2021 - 2025",
-    cgpa: "8.27 CGPA",
+    year: "2023 - 2025",
+    cgpa: "7.9 CGPA",
     points: [
-      "Published an IJCRT research paper.",
-      "Completed a full-time Java Full Stack internship.",
-      "Built two major end-to-end full-stack projects.",
-      "Solved and practiced 500+ SQL queries.",
+      "Successfully completed a full-time Java Full Stack Internship, gaining hands-on experience in building and maintaining web applications.",
+      "Designed and developed two end-to-end full-stack web applications, handling frontend, backend, and database integration.",
+      "Solved and practiced 500+ SQL queries, strengthening skills in database management, complex queries, and performance optimization.",
     ],
   },
 ] as const;
-
+export const EDUCATION2 = [
+  {
+    degree: "Bachelor of Computer Science (Bsc)",
+    college: "Don Bosco College",
+    year: "2020 - 2023",
+    cgpa: "7.7 CGPA",
+    points: [
+      "Completed a strong foundation in computer science fundamentals, including programming, data structures, databases, and software engineering.",
+      "Gained hands-on academic experience in Java, Python, SQL, and web technologies through coursework and lab projects.",
+      "Developed problem-solving and analytical skills through practical assignments, mini projects, and team-based work.",
+    ],
+  },
+] as const;
 
 
 
@@ -192,12 +218,12 @@ export const EDUCATION = [
 
 export const projects = [
   {
-    name: "Food Diet Chart Recommendation",
+    name: "A Patient-Centric Healthcare Framework",
     description:
-      "ML system that provides personalized diet and exercise recommendations using BMI and nutrient analysis.",
+      "Developed a patient-centric healthcare system integrating IoT, cloud, and blockchain to enable real-time patient monitoring, secure scalable data storage, and trusted, interoperable data sharing among healthcare providers.",
     tags: [
-      { name: "python", color: "blue-text-gradient" },
-      { name: "ml", color: "green-text-gradient" },
+      { name: "Java", color: "blue-text-gradient" },
+      { name: "MySQL", color: "green-text-gradient" },
       { name: "html", color: "pink-text-gradient" },
       { name: "css", color: "orange-text-gradient" },
     ],
@@ -207,14 +233,15 @@ export const projects = [
   },
 
   {
-    name: "Zyro – Food Delivery App",
+    name: " Foodify– Food Delivery App",
     description:
       "Full-stack food delivery system with user authentication, cart system, GST calculation and invoice generation.",
     tags: [
-      { name: "jsp", color: "blue-text-gradient" },
-      { name: "servlets", color: "green-text-gradient" },
-      { name: "mysql", color: "pink-text-gradient" },
-      { name: "tomcat", color: "orange-text-gradient" },
+      { name: "Java", color: "blue-text-gradient" },
+      { name: "Servlets", color: "green-text-gradient" },
+      { name: "MySQL", color: "pink-text-gradient" },
+      { name: "Tomcat", color: "orange-text-gradient" },
+      { name: "JDBC", color: "orange-text-gradient" },
     ],
     image: project2,
     source_code_link:
@@ -230,16 +257,16 @@ export const SOCIALS = [
   {
     name: "Linkedin",
     icon: linkedin,
-    link: "https://www.linkedin.com/in/sanjay-kumar-s-510b92287/",
+    link: "https://www.linkedin.com/in/dhileep-t-776151308?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     name: "Twitter",
     icon: twitter,
-    link: "https://x.com/sanjayleo22?t=xv_JnzbJ4-oNiSv-iO8zhQ&s=09",
+    link: "https://twitter.com/DhileepT10",
   },
   {
     name: "GitHub",
     icon: github,
-    link: "https://github.com/Sanjaykumar322004",
+    link: "https://github.com/java-dhileep",
   },
 ] as const;

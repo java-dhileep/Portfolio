@@ -1,11 +1,12 @@
 import { motion } from "framer-motion";
-import { EXPERIENCES } from "../constants";
+import { EXPERIENCES1 } from "../constants";
+import { EXPERIENCES2 } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { textVariant, fadeIn } from "../utils/motion";
 import { styles } from "../styles";
 
 // Type for a single experience item from your constants
-type ExperienceItem = (typeof EXPERIENCES)[number];
+type ExperienceItem = (typeof EXPERIENCES1)[number];
 
 type ExperienceCardProps = {
   exp: ExperienceItem;
@@ -50,7 +51,13 @@ export const Experience = () => (
       </motion.div>
 
       <div className="mt-10 flex flex-col gap-8">
-        {EXPERIENCES.map((exp, i) => (
+        {EXPERIENCES1.map((exp, i) => (
+          <ExperienceCard key={i} exp={exp} index={i} />
+        ))}
+      </div>
+
+      <div className="mt-10 flex flex-col gap-8">
+        {EXPERIENCES2.map((exp, i) => (
           <ExperienceCard key={i} exp={exp} index={i} />
         ))}
       </div>

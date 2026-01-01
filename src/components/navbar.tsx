@@ -49,9 +49,9 @@ export const Navbar = ({ hide }: NavbarProps) => {
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt="Logo" className="w-9 h-9 object-contain" />
+          {/* <img src={logo} alt="Logo" className="w-9 h-9 object-contain" /> */}
           <p className="text-white text-[18px] font-bold cursor-pointer flex">
-            Sanjay kumar&nbsp;<span className="sm:block hidden">| Developer</span>
+            Dhileep &nbsp;<span className="sm:block hidden">| Developer</span>
           </p>
         </Link>
 
